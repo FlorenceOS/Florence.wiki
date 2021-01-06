@@ -1,7 +1,7 @@
 Hardware Florence has been tested on:
 
 * Macbook Air Mid 2013
-  ![](https://cdn.discordapp.com/attachments/686192414553145365/796366645106704414/mba.png)
+  ![](http://solnavagen.asuscomm.com/mba.jpg)
 
   Not yet implemented:
     * Intel graphics
